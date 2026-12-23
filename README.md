@@ -2,11 +2,11 @@
 
 A repository for an open experiment in model-theoretic classification and theory building, with the help of AI.
 
-This is the initial repository. The topic pages describe proposed directions; no research results, completed reviews, or active work assignments are recorded yet.
+This is the initial repository. The subproject pages describe proposed directions; no research results, completed reviews, or active work assignments are recorded yet.
 
 ## Project statement
 
-Model-theoretic classification aims to classify all complete first-order theories up to bi-interpretability, i.e. in a language-independent manner. This is, of course, an infinite goal, which historically involves many things: isolating dividing lines (stability, simplicity, NIP, NTP₂, NSOPₙ, etc.) and other invariants, and developing structure on the positive side and non-structure on the negative side; studying the geometry and combinatorics of definable sets, with connections to algebra, matroids, extremal combinatorics, etc.; and studying various preorders weaker than interpretability, such as the trace definability preorder.
+Model-theoretic classification aims to classify all complete first-order theories up to bi-interpretability, i.e. in a language-independent manner. This is, of course, an infinite goal, which historically involves many things: isolating dividing lines (stability, simplicity, NIP, NTP₂, NSOPₙ, etc.) and other invariants, and developing structure on the positive side and non-structure on the negative side; studying the geometry, algebra and combinatorics of definable sets, with connections to algebra, matroids, extremal combinatorics, etc.; and studying various preorders weaker than interpretability, such as the trace definability preorder.
 
 With the public release of the latest LLM models, proof search appears to us largely a computationally solved problem, and generating proofs for well-recorded problems using LLMs is detached from expertise or insight.
 
@@ -16,11 +16,22 @@ The project will involve obtaining raw data—AI-generated proofs and examples�
 
 We welcome different levels of engagement in the project, including automated proof search, but especially developing human understanding. This can involve digestion and human presentation of particular significant results, ideas for directions, approaches and subproblems, and discussion of work in progress.
 
-## Initial topics
+## Curators
 
-- [Dividing lines](topics/dividing-lines.md)
-- [Geometry of definable sets](topics/definable-geometry.md)
-- [Comparisons between theories](topics/comparisons.md)
+- Artem Chernikov
+- Nick Ramsey
+- More to be added.
+
+## Subprojects
+
+Initial proposed subprojects:
+
+- [Dividing lines: definitions and examples](subprojects/dividing-lines.md)
+- [Structural consequences of dividing-line assumptions](subprojects/structural-consequences.md)
+- [Examples of definable geometries](subprojects/definable-geometries.md)
+- [Geometric explanations of selected arguments](subprojects/geometric-explanations.md)
+- [Comparisons between theories](subprojects/comparisons-between-theories.md)
+- [Questions on trace definability](subprojects/trace-definability.md)
 
 ## Contributing
 
@@ -31,7 +42,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) for the conventions on sources, use of A
 ## Organization
 
 ```text
-topics/          Topic overviews and research questions
+subprojects/     Individual subprojects and research questions
 entries/         Individual questions, arguments, and examples
 expositions/     Papers and expository notes
 website/         Static introduction and repository index

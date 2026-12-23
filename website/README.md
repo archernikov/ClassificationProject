@@ -1,6 +1,6 @@
 # Website
 
-Static introduction and index for this repository. The topic pages, issues, pull requests, and discussions remain on GitHub.
+Static introduction and index for this repository. The subproject pages, issues, pull requests, and discussions remain on GitHub.
 
 To preview locally, run `python3 -m http.server 4173 --directory website` from the repository root. No installation or build step is needed.
 

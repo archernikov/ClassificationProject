@@ -10,9 +10,9 @@ assignees: ""
 
 <!-- Question, example, candidate argument, correction, review, exposition brief, or exposition. -->
 
-## Topic and related entries
+## Subproject and related entries
 
-<!-- Link relevant topics and entries, if any. -->
+<!-- Link relevant subprojects and entries, if any. -->
 
 ## Exact statement or proposed scope
 

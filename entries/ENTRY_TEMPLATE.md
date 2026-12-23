@@ -5,7 +5,7 @@ This is a blank template. Replace the bracketed fields and remove instructions t
 | Field | Value |
 |---|---|
 | Entry ID | [Assigned by a curator after acceptance] |
-| Topic | [Link to a topic] |
+| Subproject | [Link to a subproject] |
 | Type | [Question / example / candidate argument / correction / exposition brief / exposition] |
 | Review status | [Not applicable — no argument submitted / unreviewed / under review / reviewed / gap identified] |
 | Presentation | [Brief / raw output / edited argument / developed exposition] |

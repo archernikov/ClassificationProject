@@ -4,7 +4,7 @@ We welcome different levels of engagement, including questions, examples, AI-gen
 
 ## Issues
 
-Use GitHub Issues to ask a precise question, propose a direction, report a correction, or record work in progress. Before opening an issue, check the relevant topic page and existing issues for related work.
+Use GitHub Issues to ask a precise question, propose a direction, report a correction, or record work in progress. Before opening an issue, check the relevant subproject page and existing issues for related work.
 
 For a question or correction, give the exact statement, assumptions, relevant sources, and any affected entry or version. A correction should identify the step at issue and explain the difficulty. The contribution issue template provides a place for this information.
 
@@ -12,7 +12,7 @@ For coordination, use the coordination issue template. Say what you are working 
 
 ## Pull requests
 
-Use a pull request to add or revise material in `topics/`, `entries/`, or `expositions/`. For a new research note, copy the [entry template](entries/ENTRY_TEMPLATE.md) to a descriptive filename. A curator can assign an entry identifier later.
+Use a pull request to add or revise material in `subprojects/`, `entries/`, or `expositions/`. For a new research note, copy the [entry template](entries/ENTRY_TEMPLATE.md) to a descriptive filename. A curator can assign an entry identifier later.
 
 In the pull request, explain the proposed addition or change and link any related issue. Include the argument or note itself, with references, use of AI, what has been checked, and contribution credit. Raw model transcripts can be included as supporting material, but the statement or question should be understandable without reading an entire transcript.
 
