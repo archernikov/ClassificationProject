@@ -2,6 +2,8 @@
 
 A repository for an open experiment in model-theoretic classification and theory building, with or without the help of AI.
 
+[Project website](https://archernikov.github.io/ClassificationProject/)
+
 The subproject list links to the corresponding research repositories.
 
 ## Project statement
