@@ -8,7 +8,7 @@ This is the initial repository. The subproject pages describe proposed direction
 
 Model-theoretic classification aims to classify all complete first-order theories up to bi-interpretability, i.e. in a language-independent manner. This is, of course, an infinite goal, which historically involves many things: isolating dividing lines (stability, simplicity, NIP, NTP₂, NSOPₙ, etc.) and other invariants, and developing structure on the positive side and non-structure on the negative side; studying the geometry, algebra and combinatorics of definable sets, with connections to algebra, matroids, extremal combinatorics, etc.; and studying various preorders weaker than interpretability, such as the trace definability preorder.
 
-With the public release of the latest LLM models, proof search appears to us largely a computationally solved problem, and generating proofs for well-recorded problems using LLMs is detached from expertise or insight.
+With the public release of the latest LLM models, proof search appears to us largely a computationally solved problem, and generating proofs for well-recorded problems using LLMs is detached from expertise or insight. Hence the choice of directions and problems to focus on going forward becomes particularly important.
 
 The aim of this experiment is to systematically pursue the classification project and theory building in this new situation, hopefully as a community of researchers, with or without the help of AI.
 
