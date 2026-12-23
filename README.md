@@ -2,7 +2,7 @@
 
 A repository for an open experiment in model-theoretic classification and theory building, with or without the help of AI.
 
-The subproject list links to existing research repositories and proposed directions.
+The subproject list links to the corresponding research repositories.
 
 ## Project statement
 
@@ -24,15 +24,7 @@ We welcome different levels of engagement in the project, including automated pr
 
 ## Subprojects
 
-Subprojects and proposed directions:
-
 - [NTP₂ = resilience](https://github.com/archernikov/ntp2-resilience)
-- [Dividing lines: definitions and examples](subprojects/dividing-lines.md)
-- [Structural consequences of dividing-line assumptions](subprojects/structural-consequences.md)
-- [Examples of definable geometries](subprojects/definable-geometries.md)
-- [Geometric explanations of selected arguments](subprojects/geometric-explanations.md)
-- [Comparisons between theories](subprojects/comparisons-between-theories.md)
-- [Questions on trace definability](subprojects/trace-definability.md)
 
 ## Contributing
 
