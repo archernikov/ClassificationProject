@@ -1,6 +1,6 @@
 # Classification Project
 
-A repository for an open experiment in model-theoretic classification and theory building, with the help of AI.
+A repository for an open experiment in model-theoretic classification and theory building, with the help of AI. AI-free contributions are also very welcome.
 
 This is the initial repository. The subproject pages describe proposed directions; no research results, completed reviews, or active work assignments are recorded yet.
 
@@ -10,7 +10,7 @@ Model-theoretic classification aims to classify all complete first-order theorie
 
 With the public release of the latest LLM models, proof search appears to us largely a computationally solved problem, and generating proofs for well-recorded problems using LLMs is detached from expertise or insight.
 
-The aim of this experiment is to systematically pursue the classification project and theory building in this new situation, in an open way, hopefully as a community of researchers, with the help of AI.
+The aim of this experiment is to systematically pursue the classification project and theory building in this new situation, in an open way, hopefully as a community of researchers, with the help of AI. AI-free contributions are also very welcome.
 
 The project will involve obtaining raw data—AI-generated proofs and examples—and gradually developing human understanding, in terms of carefully human-written and readable papers explaining the uncovered landscape and particular results or invariants of significance. We also hope to experiment with new formats.
 
